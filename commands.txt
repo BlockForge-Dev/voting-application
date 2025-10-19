@@ -1,0 +1,28 @@
+sui client call \
+ --package 0x8bfc0a844e1a9389471b85f5c8cbafba68e85dcffbdb583f351916cdde0a2a1b \
+
+ --module dashboard \
+ -- function create_proposal \
+ --args "Proposal 1" "Proposal description 1" 1768564857 \
+ --gas-budget 100000000
+
+
+
+ sui client ptb \
+ --move-call 0x8bfc0a844e1a9389471b85f5c8cbafba68e85dcffbdb583f351916cdde0a2a1b ::dashboard::create_proposal \
+ '"Proposal 2"'\
+ '"Proposal description 2"'\
+ 1768564857
+
+
+
+sui client ptb \
+  --move-call 0x8bfc0a844e1a9389471b85f5c8cbafba68e85dcffbdb583f351916cdde0a2a1b::dashboard::create_proposal '"Proposal 6"' '"Proposal description 6"' 1768564857 \
+  --split-coins gas "[1000]" \
+  --assign coin \
+  --transfer-objects "[coin]" @0x11c34de2e955eb153d931a78b8073ab3540614afecad0d58e9252bdc5182f5db
+  --gas-budget 100000000
+  
+
+  walet2
+  toss series balance transfer remove inch marine degree prevent like region subject

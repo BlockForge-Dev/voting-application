@@ -1,0 +1,1 @@
+export const TESTNET_PACKAGE_ID="0x8bfc0a844e1a9389471b85f5c8cbafba68e85dcffbdb583f351916cdde0a2a1b"
